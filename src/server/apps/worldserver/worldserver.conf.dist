@@ -2108,6 +2108,13 @@ Rate.MoveSpeed.Player = 1
 Rate.MoveSpeed.NPC = 1
 
 #
+#    Rate.MoveSpeed.FlightPath
+#        Description: Movement speed rate for flight paths.
+#        Default:     1
+
+Rate.MoveSpeed.FlightPath = 1
+
+#
 #    Rate.Damage.Fall
 #        Description: Damage after fall rate.
 #        Default:     1

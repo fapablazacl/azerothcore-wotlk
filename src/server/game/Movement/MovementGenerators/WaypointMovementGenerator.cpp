@@ -691,7 +691,10 @@ void FlightPathMovementGenerator::DoReset(Player* player)
     }
     init.SetFirstPointId(GetCurrentNode());
     init.SetFly();
-    init.SetVelocity(PLAYER_FLIGHT_SPEED);
+
+    // fapablaza: Now we get the speed rate from the config
+    const float rate = sWorld->getRate(RATE_MOVESPEED_FLIGHTPATH);
+    init.SetVelocity(PLAYER_FLIGHT_SPEED * rate);
     init.Launch();
 }
 
